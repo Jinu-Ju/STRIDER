@@ -1,6 +1,6 @@
 # STRIDER Research Website
 
-**Project page:** https://milkomedia.github.io/STRIDER/
+**Project page:** https://jinu-ju.github.io/STRIDER/
 
 **Morph to Survive: Feasibility-Aware MPC for Rotor Thrust Saturation Mitigation in Morphable Multirotors**
 
@@ -12,9 +12,9 @@ These repositories serve separate purposes:
 
 | Resource | Location | Contents |
 | --- | --- | --- |
-| Website repository | [Milkomedia/STRIDER](https://github.com/Milkomedia/STRIDER) | Website source, research images, and media configuration |
-| Published website | [milkomedia.github.io/STRIDER/](https://milkomedia.github.io/STRIDER/) | The research project page served by GitHub Pages |
-| Simulation repository | [Milkomedia/STRIDER_MPC_MuJoCo](https://github.com/Milkomedia/STRIDER_MPC_MuJoCo) | MuJoCo model, controllers, execution code, plotting UI, and installation instructions |
+| Website repository | [Jinu-Ju/STRIDER](https://github.com/Jinu-Ju/STRIDER) | Website source, research images, and media configuration |
+| Published website | [jinu-ju.github.io/STRIDER/](https://jinu-ju.github.io/STRIDER/) | The research project page served by GitHub Pages |
+| Simulation repository | [Jinu-Ju/STRIDER_MPC_MuJoCo](https://github.com/Jinu-Ju/STRIDER_MPC_MuJoCo) | MuJoCo model, controllers, execution code, plotting UI, and installation instructions |
 
 The website links visitors to the simulation repository through its **Simulation code** and **View repository** buttons. Updating this website does not change the simulation code. The controller tabs on this page display prerecorded videos and concise descriptions; the MuJoCo simulation and plotting UI run locally after downloading the separate simulation repository.
 
@@ -37,16 +37,16 @@ The code link currently points to the development repository. Once the curated f
 
 ## Update the existing website
 
-The `Milkomedia/STRIDER` repository already exists. Use one of the following methods.
+The `Jinu-Ju/STRIDER` repository already exists. Use one of the following methods.
 
 ### GitHub web interface
 
 1. Extract this ZIP and open the enclosed `STRIDER` folder.
-2. Open `Milkomedia/STRIDER` on GitHub.
+2. Open `Jinu-Ju/STRIDER` on GitHub.
 3. Select **Add file → Upload files**.
 4. Upload the **contents** of the extracted folder, including `index.html`, the `assets` folder, and the documentation files. Do not upload the ZIP or add an extra enclosing `STRIDER` directory inside the repository.
 5. Commit the changes to the branch used by GitHub Pages.
-6. Wait for the Pages deployment to finish, then refresh https://milkomedia.github.io/STRIDER/.
+6. Wait for the Pages deployment to finish, then refresh https://jinu-ju.github.io/STRIDER/.
 
 Keep `index.html` at the repository root. Preserve any unrelated files and existing GitHub Pages settings in the repository.
 
@@ -63,7 +63,7 @@ If you already have a local clone, copy the extracted folder's contents into tha
 If you need a fresh clone:
 
 ```bash
-git clone https://github.com/Milkomedia/STRIDER.git
+git clone https://github.com/Jinu-Ju/STRIDER.git
 cd STRIDER
 ```
 
@@ -91,7 +91,7 @@ If Pages is already configured successfully, retain that configuration. For a br
 
 Select **Save**. Check the deployment result in Actions and the published URL under Settings → Pages.
 
-A separate `milkomedia.github.io` repository is not required for this project site. Do not enter `milkomedia.github.io` in the Custom domain field. An existing account-level custom domain may affect the final destination; the address displayed by GitHub is authoritative.
+A separate `jinu-ju.github.io` repository is not required for this project site. Do not enter `jinu-ju.github.io` in the Custom domain field. An existing account-level custom domain may affect the final destination; the address displayed by GitHub is authoritative.
 
 ## Local preview
 
@@ -109,7 +109,7 @@ Most content is configured in `assets/site-config.js`.
 
 | Setting | Purpose |
 | --- | --- |
-| `siteUrl` | Canonical project URL: `https://milkomedia.github.io/STRIDER/` |
+| `siteUrl` | Canonical project URL: `https://jinu-ju.github.io/STRIDER/` |
 | `headline`, `subtitle` | Final paper title |
 | `authors`, `affiliations` | Author order, institution numbers, compact names, and full department details |
 | `authorNotes`, `researchAffiliationNote` | Contribution markers and research-time affiliations |
@@ -143,7 +143,7 @@ In the existing `video` object in `assets/site-config.js`, keep `provider: "yout
 ```javascript
 video: {
   provider: "youtube",
-  youtubeId: "",
+  youtubeId: "https://youtu.be/PFnA3T6QrlM",
   src: "",
   mimeType: "video/mp4",
   poster: "./assets/images/flight.webp",
@@ -214,7 +214,7 @@ Paths and filenames must match their capitalization. Preserve the uppercase `/ST
 
 ## Check after deployment
 
-- Confirm that the page and images load at https://milkomedia.github.io/STRIDER/.
+- Confirm that the page and images load at https://jinu-ju.github.io/STRIDER/.
 - Check the four controller tabs, MuJoCo/Plot UI tabs, and screenshot enlargement.
 - After adding the actual video, check playback, fullscreen, chapter seeking, and the external video link.
 - Add only confirmed paper, DOI, author, and citation information.

@@ -3,7 +3,7 @@ window.STRIDER_CONFIG = {
   projectName: "STRIDER",
   headline: "Morph to Survive",
   subtitle: "Feasibility-Aware MPC for Rotor Thrust Saturation Mitigation in Morphable Multirotors",
-  siteUrl: "https://milkomedia.github.io/STRIDER/",
+  siteUrl: "https://jinu-ju.github.io/STRIDER/",
 
   // Author order, affiliations, and contribution notes follow the manuscript.
   authors: [
@@ -41,7 +41,7 @@ window.STRIDER_CONFIG = {
   },
 
   links: {
-    codeUrl: "https://github.com/Milkomedia/STRIDER_MPC_MuJoCo",
+    codeUrl: "https://github.com/Jinu-Ju/STRIDER_MPC_MuJoCo",
     documentationUrl: "",
     labUrl: "",
     contactUrl: "mailto:seungjae_lee@seoultech.ac.kr"
@@ -62,7 +62,7 @@ window.STRIDER_CONFIG = {
   video: {
     // Use "youtube" for a hosted video or "mp4" for a direct video URL/file.
     provider: "youtube",
-    youtubeId: "https://youtu.be/ldRSqi8bl2Q",
+    youtubeId: "https://youtu.be/PFnA3T6QrlM",
     src: "",
     mimeType: "video/mp4",
     poster: "./assets/images/flight.webp",
