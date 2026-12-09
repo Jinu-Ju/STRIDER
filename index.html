@@ -7,6 +7,7 @@
   <meta name="description" content="STRIDER: feasibility-aware model predictive control for rotor thrust saturation mitigation in morphable multirotors. Flight experiments and a MuJoCo simulation release.">
   <meta name="theme-color" content="#142333">
   <meta name="author" content="Jinu Ju, Dongjae Lee, Hanryung Shin, Sunyoung Kong, Youngjun Kim, Seung Jae Lee">
+  <meta name="citation_doi" content="10.1109/LRA.2026.3761626">
   <meta property="og:type" content="website">
   <meta property="og:title" content="STRIDER — Morph to Survive">
   <meta property="og:description" content="Coordinating rotor-position morphing and attitude-reference correction for off-center payload transportation.">
@@ -15,9 +16,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://jinu-ju.github.io/STRIDER/">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./assets/styles.css?v=bibtex1">
-  <script src="./assets/site-config.js?v=bibtex1" defer></script>
-  <script src="./assets/app.js?v=bibtex1" defer></script>
+  <link rel="stylesheet" href="./assets/styles.css?v=doi1">
+  <script src="./assets/site-config.js?v=doi1" defer></script>
+  <script src="./assets/app.js?v=doi1" defer></script>
   <title>STRIDER — Morph to Survive</title>
 </head>
 <body>
@@ -29,7 +30,7 @@
         STRIDER
       </a>
       <nav aria-label="Main navigation">
-        <a href="#overview">Overview</a><a href="#video">Video</a><a href="#simulation">Simulation</a><a href="#publication">BibTeX</a>
+        <a href="#overview">Overview</a><a href="#video">Video</a><a href="#simulation">Simulation</a><a href="#publication">Cite</a>
       </nav>
       <a class="header-code" data-code-link href="https://github.com/Jinu-Ju/STRIDER_MPC_MuJoCo" target="_blank" rel="noopener">GitHub</a>
     </div>
@@ -51,7 +52,7 @@
       <div class="button-row hero-actions">
         <a class="button primary" data-code-link href="https://github.com/Jinu-Ju/STRIDER_MPC_MuJoCo" target="_blank" rel="noopener">Simulation code</a>
         <a class="button secondary" href="#video">Experiment video</a>
-        <a class="button secondary" data-paper-link href="#publication" aria-label="Paper information; publication link forthcoming">Paper <span class="button-note" data-paper-note>forthcoming</span></a>
+        <a class="button secondary" data-paper-link href="https://doi.org/10.1109/LRA.2026.3761626" target="_blank" rel="noopener" aria-label="Read the paper">Paper</a>
       </div>
       <figure class="hero-figure">
         <div class="hero-media" id="hero-media">
@@ -141,8 +142,10 @@
 
     <section class="publication-section" id="publication" aria-labelledby="publication-heading">
       <div class="container section" id="bibtex-container">
+        <div class="bibtex-header"><h2 id="publication-heading">Cite this paper</h2></div>
+        <p id="ieee-citation">J. Ju, D. Lee, H. Shin, S. Kong, Y. Kim and S. J. Lee, "Morph to Survive: Feasibility-Aware MPC for Rotor Thrust Saturation Mitigation in Morphable Multirotors," in IEEE Robotics and Automation Letters, doi: <a class="text-link" href="https://doi.org/10.1109/LRA.2026.3761626" target="_blank" rel="noopener">10.1109/LRA.2026.3761626</a>.</p>
         <div class="bibtex-header">
-          <h2 id="publication-heading">BibTeX</h2>
+          <h3>BibTeX</h3>
           <button type="button" id="copy-citation" aria-label="Copy BibTeX">Copy</button>
         </div>
         <pre><code id="bibtex-code">@article{ju2026morph,
@@ -150,7 +153,8 @@
   author = {Ju, Jinu and Lee, Dongjae and Shin, Hanryung and Kong, Sunyoung and Kim, Youngjun and Lee, Seung Jae},
   journal = {IEEE Robotics and Automation Letters},
   year = {2026},
-  note = {Accepted for publication, November 2026}
+  doi = {10.1109/LRA.2026.3761626},
+  keywords = {Modeling;Rotors;Payloads;Resource management;Modules (abstract algebra);Torque;Geometry;Limiting;Dynamics;Vehicles;Aerial robotics;morphable multirotors;model predictive control;control allocation;rotor thrust saturation;payload transportation}
 }</code></pre>
         <p id="copy-status" role="status" class="fine-print" hidden></p>
       </div>

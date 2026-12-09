@@ -85,6 +85,22 @@
     });
     document.querySelectorAll("[data-paper-note]").forEach((note) => { note.hidden = true; });
   }
+  if (publication.citationText) {
+    const citation = byId("ieee-citation");
+    const doiUrl = safeUrl(publication.doiUrl);
+    const doi = doiUrl && doiUrl.replace("https://doi.org/", "");
+    citation.textContent = publication.citationText;
+    if (doi && publication.citationText.includes(doi)) {
+      const [before, after] = publication.citationText.split(doi);
+      const link = document.createElement("a");
+      link.className = "text-link";
+      link.href = doiUrl;
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.textContent = doi;
+      citation.replaceChildren(before, link, after);
+    }
+  }
   if (publication.bibtex) {
     byId("bibtex-code").textContent = publication.bibtex.trim();
   }

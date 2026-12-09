@@ -31,7 +31,7 @@ Use the uppercase **STRIDER** repository name and **/STRIDER/** URL consistently
 - Configurable publication links, authors, affiliations, DOI, and BibTeX.
 - Responsive layouts, keyboard-accessible tabs, and reduced-motion support.
 
-The six authors, five affiliations, co-first authors, corresponding author, and accepted-manuscript citation follow `RAL_strider-6.pdf`. Compact institution names appear below the title; full departments and the research-time affiliation note are available under **Author affiliations**. BibTeX is expandable. The paper URL and DOI remain empty until available; the manuscript PDF is not bundled. Existing video files and chapter times are preserved.
+The Paper button and IEEE citation link to https://doi.org/10.1109/LRA.2026.3761626. The BibTeX entry includes the DOI and IEEE keywords. The manuscript PDF is not bundled.
 
 The code link currently points to the development repository. Once the curated four-controller simulation is public, update its URL if necessary and set `release.status` to `"available"`. The included screenshots are development previews, not a new quantitative comparison.
 

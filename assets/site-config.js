@@ -29,14 +29,15 @@ window.STRIDER_CONFIG = {
     venue: "IEEE Robotics and Automation Letters",
     year: "2026",
     paperUrl: "",
-    doiUrl: "",
-    // Provisional accepted-manuscript citation; update from IEEE when available.
+    doiUrl: "https://doi.org/10.1109/LRA.2026.3761626",
+    citationText: `J. Ju, D. Lee, H. Shin, S. Kong, Y. Kim and S. J. Lee, "Morph to Survive: Feasibility-Aware MPC for Rotor Thrust Saturation Mitigation in Morphable Multirotors," in IEEE Robotics and Automation Letters, doi: 10.1109/LRA.2026.3761626.`,
     bibtex: `@article{ju2026morph,
   title = {Morph to Survive: Feasibility-Aware {MPC} for Rotor Thrust Saturation Mitigation in Morphable Multirotors},
   author = {Ju, Jinu and Lee, Dongjae and Shin, Hanryung and Kong, Sunyoung and Kim, Youngjun and Lee, Seung Jae},
   journal = {IEEE Robotics and Automation Letters},
   year = {2026},
-  note = {Accepted for publication, November 2026}
+  doi = {10.1109/LRA.2026.3761626},
+  keywords = {Modeling;Rotors;Payloads;Resource management;Modules (abstract algebra);Torque;Geometry;Limiting;Dynamics;Vehicles;Aerial robotics;morphable multirotors;model predictive control;control allocation;rotor thrust saturation;payload transportation}
 }`
   },
 
